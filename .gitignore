@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+bun.lock
+
+# Build output
+dist/
+.output/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TanStack / Vite cache
+.tanstack/
+.wrangler/
