@@ -188,6 +188,18 @@ const projects = [
     icon: BarChart3,
     accent: "from-highlight to-primary",
   },
+  {
+    id: 3 ,
+    name: "ServeQ",
+    tagline: "Smart Restaurant Ordering & Management Platform",
+    url: "https://serve-q.vercel.app/",
+    urlDisplay: "serve-q.vercel.app",
+    image: "/demo3.png",
+    desc: "QR-based restaurant ordering system that allows customers to scan, browse menus, place orders, and track order status directly from their table. Built to improve service efficiency, reduce waiting times, and provide a seamless mobile-first dining experience.",
+    tags: ["QR Ordering", "Mobile-First UX", "Order Tracking", "Table Management"],
+    icon: BarChart3,
+    accent: "from-highlight to-primary",
+  },
 ];
 
 const AUTO_INTERVAL = 4000;
