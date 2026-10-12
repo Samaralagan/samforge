@@ -14,13 +14,13 @@ import { CookieBanner } from "@/components/zelvo/CookieBanner";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "SamForge — Frontend & Backend Web Development" },
+      { title: "samaralagan — Frontend & Backend Web Development" },
       {
         name: "description",
         content:
-          "SamForge builds modern web applications, SaaS platforms, business websites, and full-stack solutions focused on performance and clean code.",
+          "samaralagan builds modern web applications, SaaS platforms, business websites, and full-stack solutions focused on performance and clean code.",
       },
-      { property: "og:title", content: "SamForge — Web Development, Front to Back" },
+      { property: "og:title", content: "samaralagan — Web Development, Front to Back" },
       { property: "og:description", content: "Freelance web developer specializing in frontend & backend — building fast, clean, production-ready web apps." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
@@ -41,7 +41,7 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Organization",
-          name: "SamForge",
+          name: "samaralagan",
           url: "/",
           description: "Web development studio specialising in frontend, backend, full-stack apps, SaaS platforms, and business websites.",
         }),

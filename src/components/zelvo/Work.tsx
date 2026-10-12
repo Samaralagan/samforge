@@ -200,6 +200,30 @@ const projects = [
     icon: BarChart3,
     accent: "from-highlight to-primary",
   },
+  {
+    id: 4 ,
+    name: "EmPowerPro",
+    tagline: "Employee Management System",
+    url: "https://github.com/Samaralagan/EmPowerPro",
+    urlDisplay: "Empowerpro",
+    image: "/demo4.png",
+    desc: "A web-based employee management platform designed to streamline HR operations and improve organizational efficiency within the IT industry. Integrates essential features including payment slip management, leave management, complaint handling, job vacancy management, attendance tracking, and project management into a centralized system.",
+    tags: ["Employee Management", "HR Automation", "Attendance Tracking", "Project Management"],
+    icon: BarChart3,
+    accent: "from-highlight to-primary",
+  },
+  {
+    id: 5 ,
+    name: "Gomez",
+    tagline: "Hospital Management System",
+    url: "https://github.com/MohamedShafraz/Gomez",
+    urlDisplay: "Gomez",
+    image: "/demo5.png",
+    desc: "A web-based hospital management platform designed to streamline hospital operations and improve efficiency for both patients and staff. Provides essential functionalities for patient management and appointment scheduling, helping simplify administrative workflows and deliver a more organized healthcare management experience.",
+    tags: ["Appointment Scheduling", "Patient Management", "Healthcare Administration", "Workflow Optimization"],
+    icon: BarChart3,
+    accent: "from-highlight to-primary",
+  },
 ];
 
 const AUTO_INTERVAL = 4000;

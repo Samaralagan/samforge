@@ -339,7 +339,7 @@ export function Why() {
     <section className="relative py-7 sm:py-10">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHeader
-          eyebrow="Why SamForge"
+          eyebrow="Why samaralagan"
           title="Why work with me?"
           sub="I care about the work I put my name on. Here's what that means for you."
         />

@@ -1,5 +1,5 @@
 {
-  "name": "samforge",
+  "name": "samaralagan",
   "private": true,
   "sideEffects": ["**/ContactFormWidget.ts"],
   "type": "module",

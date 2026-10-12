@@ -6,7 +6,7 @@ type Message = { from: "bot" | "user"; text: string };
 
 const GREET: Message = {
   from: "bot",
-  text: "👋 Hi! I'm SamForge's assistant. Ask me about our services, process, or how to get started.",
+  text: "👋 Hi! I'm samaralagan's assistant. Ask me about our services, process, or how to get started.",
 };
 
 const RESPONSES: { match: RegExp; reply: string }[] = [
@@ -69,7 +69,7 @@ export function Chatbot() {
                   <Bot className="h-4 w-4 text-highlight" />
                 </div>
                 <div>
-                  <div className="text-sm font-semibold">SamForge Assistant</div>
+                  <div className="text-sm font-semibold">samaralagan Assistant</div>
                   <div className="flex items-center gap-1 text-[10px] text-muted-foreground">
                     <span className="h-1.5 w-1.5 rounded-full bg-green-400 inline-block" />
                     Online

@@ -60,8 +60,8 @@ export function Navbar() {
         >
           <a href="#home" className="flex items-center group">
             <img
-              src="/logo.png"
-              alt="SamForge"
+              src="/favicon.png"
+              alt="samaralagan"
               className="h-10 w-auto object-contain transition-opacity group-hover:opacity-85"
             />
           </a>
